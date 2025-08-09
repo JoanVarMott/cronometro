@@ -1,0 +1,70 @@
+/* estilos generales */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url('./img/time.avif') no-repeat center center/cover;
+}
+
+/* contenedores */
+
+.contenedor-principal{
+    width: 80vw;
+    max-width: 600px;
+    min-height: 350px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.contenedor-botones {
+    padding: 20px;
+}
+
+/* cronometro */
+
+#cronometro {
+    width: 100%;
+    font-size: 5rem;
+    font-weight: bold;
+    user-select: none;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* botones */
+.boton {
+    width: 80px;
+    height: 80px;
+    padding: 10px 20px;
+    font-size: 2rem;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#boton-inicio-pausa.iniciar,
+#boton-inicio-pausa.iniciar i {
+    background-color: #28a745;
+}
+
+#boton-inicio-pausa.pausar,
+#boton-inicio-pausa.pausar i {
+    background-color: #1ecbff;
+}
+
+#boton-reiniciar {
+    background-color: #dc3545;
+}
